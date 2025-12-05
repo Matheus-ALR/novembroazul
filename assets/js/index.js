@@ -1,7 +1,8 @@
 let imagens =[
     '../imgs/img1.jpg',
-    
-    '../imgs/img3.jpg',
+     '../imgs/novembro.jpg',
+    '../imgs/img2.jpg',
+   
 ]
 
 function exibirImagem() {

@@ -43,17 +43,23 @@ main {
 }
 
 .Carrosel-imagens {
-    display: flex;              /* ativa flexbox */
-    justify-content: center;    /* centraliza horizontalmente */
-    align-items: center;        /* centraliza verticalmente */
-    height: 400px;              /* altura do container (ajuste conforme necessário) */
+    display: flex;
+    justify-content: center; 
+    align-items: center;      
+    width: 100%;              
+    height: 400px;             
+    overflow: hidden;          
+    background-color:#87cefa;    
 }
 
 .img-carrosel {
-    max-width: 100%;            /* garante que não ultrapasse a largura */
-    max-height: 100%;           /* garante que não ultrapasse a altura */
-    object-fit: contain;        /* mantém proporção da imagem */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;         /* imagem cobre todo o espaço */
+    display: block;
 }
+
+
 
 
 footer {
