@@ -1,0 +1,28 @@
+let imagens =[
+    '../imgs/img1.jpg',
+    
+    '../imgs/img3.jpg',
+]
+
+function exibirImagem() {
+    let imagemCarrosel = document.getElementById('img-carrosel')
+    imagemCarrosel.src = imagens [indiceAtualListaImagem]
+}
+
+indiceAtualListaImagem = 0
+
+
+setInterval(function() {
+    exibirImagem()
+    indiceAtualListaImagem++
+
+    if(indiceAtualListaImagem > 2){
+        indiceAtualListaImagem = 0
+    }
+
+},5000);
+
+
+
+exibirImagem()
+indiceAtualListaImagem++
