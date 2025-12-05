@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - Novembro Azul</title>
+  <link rel="stylesheet" href="../css/contato.css">
+</head>
+<body>
+  <header>
+    <h1>Novembro Azul</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="informacoes.html">Informações</a></li>
+        <li><a href="prevencao.html">Prevenção</a></li>
+        <li><a href="contato.html" class="ativo">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="contato">
+      <h2>Entre em contato</h2>
+      <form onsubmit="enviarWhatsApp(); return false;">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="telefone">Telefone:</label>
+        <input type="text" id="telefone" name="telefone" required>
+
+        <label for="comentario">Comentário:</label>
+        <textarea id="comentario" name="comentario" rows="5" required></textarea>
+
+        <button type="submit">Enviar via WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Campanha Novembro Azul</p>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    function enviarWhatsApp() {
+      let nome = document.getElementById("nome").value;
+      let email = document.getElementById("email").value;
+      let telefone = document.getElementById("telefone").value;
+      let comentario = document.getElementById("comentario").value;
+
+      let numero = "5519998588924"; // número do WhatsApp com DDI + DDD
+      let mensagem = `Olá, meu nome é ${nome}%0AEmail: ${email}%0ATelefone: ${telefone}%0AComentário: ${comentario}`;
+
+      let url = `https://wa.me/${numero}?text=${mensagem}`;
+
+      window.open(url, '_blank');
+    }
+  </script>
+</body>
+</html>
