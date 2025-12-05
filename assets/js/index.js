@@ -1,7 +1,7 @@
 let imagens =[
-    '../imgs/img1.jpg',
-     '../imgs/novembro.jpg',
-    '../imgs/img2.jpg',
+    'assets/imgs/img1.jpg',
+     'assets/imgs/novembro.jpg',
+    'assets/imgs/img2.jpg',
    
 ]
 
