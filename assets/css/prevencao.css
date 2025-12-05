@@ -16,23 +16,49 @@ header h1 {
   margin: 0;
 }
 
-nav ul {
-  list-style: none;
-  padding: 0;
-  margin: 1rem 0 0;
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
   display: flex;
-  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background: #0d47a1; /* azul principal */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.logo img {
+  display: block;
+  height: 40px;
+  width: auto;
+  border-radius: 6px;
+  object-fit: cover;
+  /* Ajuste se a imagem for muito grande */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
   gap: 1rem;
 }
 
-nav a {
-  color: #fff;
+.nav-links a {
   text-decoration: none;
-  font-weight: bold;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
-nav a.ativo {
-  border-bottom: 2px solid #fff;
+.nav-links a:hover,
+.nav-links a:focus {
+  background: rgba(255, 255, 255, 0.15);
+  color: #e3f2fd;
+  outline: none;
 }
 
 .container {
